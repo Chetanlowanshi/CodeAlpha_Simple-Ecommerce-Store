@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | ShopEase</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>ShopEase</h2>
+
+            <div class="nav-actions">
+                <a href="index.html">Home</a>
+                <a href="cart.html">Cart</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="checkout-container">
+
+        <div class="checkout-heading">
+            <h1>Secure Checkout</h1>
+            <p>Complete your details to place your order.</p>
+        </div>
+
+        <form id="checkout-form">
+
+            <div class="checkout-details">
+
+                <section class="checkout-card">
+                    <h2>👤 Customer Information</h2>
+
+                    <label>Full Name</label>
+                    <input type="text" id="customer-name"
+                        placeholder="Enter your full name" required>
+
+                    <label>Email Address</label>
+                    <input type="email" id="customer-email"
+                        placeholder="Enter your email" required>
+
+                    <label>Phone Number</label>
+                    <input type="tel" id="customer-phone"
+                        placeholder="10-digit mobile number"
+                        pattern="[0-9]{10}" maxlength="10" required>
+                </section>
+
+                <section class="checkout-card">
+                    <h2>📍 Delivery Address</h2>
+
+                    <label>Full Address</label>
+                    <textarea id="address"
+                        placeholder="House number, street, area"
+                        required></textarea>
+
+                    <label>City</label>
+                    <input type="text" id="city"
+                        placeholder="Enter your city" required>
+
+                    <label>PIN Code</label>
+                    <input type="text" id="pincode"
+                        placeholder="6-digit PIN code"
+                        pattern="[0-9]{6}" maxlength="6" required>
+                </section>
+
+                <section class="checkout-card">
+                    <h2>💳 Payment Method</h2>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment"
+                            value="COD" checked>
+                        Cash on Delivery
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment"
+                            value="UPI">
+                        UPI (Demo only)
+                    </label>
+
+                </section>
+
+            </div>
+
+            <aside class="checkout-summary">
+
+                <h2>Order Summary</h2>
+
+                <div id="checkout-items"></div>
+
+                <div class="summary-total">
+                    <span>Total Amount</span>
+                    <strong id="checkout-total">₹0</strong>
+                </div>
+
+                <button type="submit" id="place-order-btn">
+                    Place Order →
+                </button>
+
+                <p class="secure-message">
+                    🔒 Your order details are securely handled
+                    in this demo.
+                </p>
+
+            </aside>
+
+        </form>
+
+    </main>
+
+    <script src="js/checkout.js"></script>
+
+</body>
+</html>
